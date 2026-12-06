@@ -22,3 +22,14 @@
 # Reviewed 2026-09-07: maintainer dpeukert, builds github.com/bluetuith-org/bluetuith
 # tag v0.2.7 from a b2sum-verified checkout; only repo makedepends (go, git).
 bluetuith 1a6ab61e1e14e72fd6b40858c0b144f87da435c6
+
+# ── Passwords ──────────────────────────────────────────────────────
+# 1Password CLI (`op`); no repo package exists.
+# Reviewed 2026-12-06: maintainer slurpee since 2019, v2.41.1. Downloads the
+# official zip from cache.agilebits.com (sha256-pinned) and checks op.sig
+# against 1Password's code-signing key. The .install hook creates the
+# onepassword-cli group and makes /usr/bin/op setgid, which the desktop app
+# integration needs.
+# check() needs the signing key in your keyring first:
+#   gpg --recv-keys 3FEF9748469ADBE15DA7CA80AC2D62742012EA22
+1password-cli a18aa43bfcf753042eab690c95941d01eec6a70c

@@ -71,6 +71,7 @@ qt6ct                      # Qt6 platform theme bridge
 # ── Utilities ──────────────────────────────────────────────────────
 nautilus                   # GTK file manager (SUPER+E)
 nautilus-python            # nautilus extension support
+gvfs-dnssd                 # nautilus: finds DNS-SD (mDNS) network shares and opens WebDAV
 nwg-displays               # GUI monitor configurator — helps write hypr/conf/monitors.lua
 imagemagick                # wallpaper normalisation + SDDM background blur
 rsync                      # apply.sh sync_dir (mirror with --delete)
